@@ -1,4 +1,3 @@
-
 # 💼 AI-Powered Job Match Platform
 
 An end-to-end job discovery platform that leverages **Cohere embeddings** to match job seekers with suitable roles based on their profile, experience, skills, and preferences.
@@ -12,20 +11,20 @@ An end-to-end job discovery platform that leverages **Cohere embeddings** to mat
 
 > ⚠️ Note: Render backend may take up to **50 seconds** to wake from standby.
 
-- **GitHub Repository:** [https://github.com/Ash0508/AI-Powered-Job-Match](https://github.com/Ash0508/AI-Powered-Job-Match)
+- **GitHub Repository:** [https://github.com/Ash0508/AI-Powered-Job-Match](https://github.com/Keyur786/Job-Match-With-AI)
 
 ---
 
-## 🛠 Tech Stack
 
-| Layer        | Technology             |
-|--------------|------------------------|
-| Frontend     | React.js + Tailwind CSS + Vite |
-| Backend      | Node.js + Express.js   |
-| Database     | MongoDB (Mongoose ORM) |
-| AI Engine    | Cohere AI (v2 SDK)     |
-| Auth         | JWT with HTTP-only cookies |
-| Deployment   | Firebase (frontend) + Render (backend) |
+
+| Layer      | Technology                             |
+| ---------- | -------------------------------------- |
+| Frontend   | React.js + Tailwind CSS + Vite         |
+| Backend    | Node.js + Express.js                   |
+| Database   | MongoDB (Mongoose ORM)                 |
+| AI Engine  | Cohere AI (v2 SDK)                     |
+| Auth       | JWT with HTTP-only cookies             |
+| Deployment | Firebase (frontend) + Render (backend) |
 
 ---
 
@@ -92,23 +91,23 @@ https://ai-powered-job-match.onrender.com/api
 
 ### 👤 User Routes
 
-| Method | Endpoint              | Description              |
-|--------|-----------------------|--------------------------|
-| POST   | `/users/register`     | Register a new user      |
-| POST   | `/users/login`        | Login and receive JWT    |
-| POST   | `/users/logout`       | Logout & clear cookie    |
-| GET    | `/users/validateToken`| Validate active session  |
-| GET    | `/users/profile`      | Fetch user profile (auth)|
-| PUT    | `/users/profile`      | Update user profile (auth)|
+| Method | Endpoint               | Description                |
+| ------ | ---------------------- | -------------------------- |
+| POST   | `/users/register`      | Register a new user        |
+| POST   | `/users/login`         | Login and receive JWT      |
+| POST   | `/users/logout`        | Logout & clear cookie      |
+| GET    | `/users/validateToken` | Validate active session    |
+| GET    | `/users/profile`       | Fetch user profile (auth)  |
+| PUT    | `/users/profile`       | Update user profile (auth) |
 
 ### 💼 Job Routes
 
-| Method | Endpoint             | Description                  |
-|--------|----------------------|------------------------------|
-| GET    | `/jobs`              | Fetch all jobs               |
-| POST   | `/jobs`              | Create a job (admin use)     |
-| DELETE | `/jobs/:id`          | Delete a job by ID           |
-| POST   | `/jobs/recommend`    | Get top 3 AI-based job matches |
+| Method | Endpoint          | Description                    |
+| ------ | ----------------- | ------------------------------ |
+| GET    | `/jobs`           | Fetch all jobs                 |
+| POST   | `/jobs`           | Create a job (admin use)       |
+| DELETE | `/jobs/:id`       | Delete a job by ID             |
+| POST   | `/jobs/recommend` | Get top 3 AI-based job matches |
 
 **Request Body for `/jobs/recommend`:**
 
@@ -179,4 +178,4 @@ ai-job-match/
 
 ## 👨‍💻 Author
 
-Built by [Ankush Singh](https://github.com/Ash0508) as part of the AI job matching challenge.
+Built by [Keyur Dobariya](https://github.com/Keyur786) as part of the AI job matching challenge.
